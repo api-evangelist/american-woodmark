@@ -8,6 +8,12 @@ artifacts:
   conformance/american-woodmark-conformance.yml:
     method: unknown
     evidence: no authorship recorded
+  data-license/american-woodmark-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/american-woodmark-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   finops/american-woodmark-finops.yml:
     method: generated
     evidence: declared in the artifact
@@ -15,6 +21,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -26,7 +38,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -95,6 +107,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/american-woodmark-llms.txt:
     method: generated
     evidence: declared in the artifact
@@ -103,6 +118,9 @@ artifacts:
     evidence: declared in the artifact
   plans/american-woodmark-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/american-woodmark-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/american-woodmark-rate-limits.yml:
     method: searched
@@ -113,6 +131,9 @@ artifacts:
   security/american-woodmark-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/american-woodmark-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/american-woodmark-jwks.json:
     method: unknown
     evidence: no authorship recorded

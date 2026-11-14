@@ -131,6 +131,14 @@ common:
     url: finops/american-woodmark-finops.yml
   - type: DomainSecurity
     url: security/american-woodmark-domain-security.yml
+  - type: UsageTerms
+    url: terms/american-woodmark-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/american-woodmark-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/american-woodmark-eligibility.yml
+  - type: DataLicense
+    url: data-license/american-woodmark-data-license.yml
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
